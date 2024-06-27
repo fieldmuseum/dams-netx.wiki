@@ -1,0 +1,21 @@
+## What's in the portal?
+
+- The portal contains NetX media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
+
+- Assets are accessible in the external portal only if they match the following criteria:
+  - Publish on Internet = "Yes" 
+  - Record Status = "Active"
+
+## Who manages the media assets?
+
+- Designated users from each museum area manage these NetX assets via EMu.  
+
+- Applicable media and data standards are listed [here](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#emultimedia).
+
+## Who manages the portal?
+
+The FM Technology Department maintains the portal front-end and coordinates with NetX when additional functionality is needed.
+
+## Who can access the portal?
+
+The portal can be accessed by internal and external users without requiring a login.
