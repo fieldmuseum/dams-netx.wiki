@@ -1,8 +1,8 @@
 ## What's in the portal?
 
-- The portal contains NetX media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
+- The portal contains media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
 
-- Assets are accessible in the external portal only if they match the following criteria:
+- Assets are accessible in the external portal only if they match the following criteria in NetX:
   - Publish on Internet = "Yes" 
   - Record Status = "Active"
 
