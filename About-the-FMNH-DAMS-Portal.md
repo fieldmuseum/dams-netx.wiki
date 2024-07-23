@@ -19,3 +19,9 @@ The FM Technology Department maintains the portal front-end and coordinates with
 ## Who can access the portal?
 
 The portal can be accessed by internal and external users without requiring a login.
+**Note:** If you have a Field Museum NetX login and are logged in when visiting the portal, your NetX user-group view will apply in the portal.  (Log out of NetX if you need to see the public view of the portal.)
+
+## How can I get to the portal from fieldmuseum.org?
+
+If you recommend adding a link to the portal from fieldmuseum.org, please let us know which page/s would help by [creating an issue](https://github.com/fieldmuseum/dams-netx/issues/new) and adding the 'portal' label to it.
+
