@@ -1,6 +1,10 @@
+## What is the portal?
+
+The portal is the public-facing website for the Field Museum digital asset management system (DAMS).  As of Fall 2024, it is publicly accessible at https://dams.fieldmuseum.tech/portals/museum-media 
+
 ## What's in the portal?
 
-- The portal contains media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
+- The portal includes media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
 
 - Assets are accessible in the external portal only if they match the following criteria in NetX:
   - Publish on Internet = "Yes" 
