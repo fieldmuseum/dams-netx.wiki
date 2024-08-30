@@ -1,3 +1,4 @@
+# FMNH internal DAMS and Public Portal for Museum Media
 
 Welcome!  This `dams-netx` repo contains information about development related to the FMNH Public Portal for media, internal DAMS, and EMu-NetX integration.
 
