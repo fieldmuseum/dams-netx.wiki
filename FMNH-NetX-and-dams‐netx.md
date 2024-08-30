@@ -1,5 +1,7 @@
 ## DAMS Development Timeline:
 
+As of 2022, NetX is the Field Museum's dedicated digital asset management system (DAMS).
+
 **2022**: NetX was implemented as the Field Museum's dedicated digital asset management system (DAMS), integrated with EMu Multimedia. 
 - A one-way connection pulls new/updated EMu Multimedia to NetX daily.
 
