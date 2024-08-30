@@ -1,4 +1,4 @@
-# How to use the FMNH DAMS Portal
+# How to use the Public Portal for Museum Media
 
 General navigation help is available [here from NetX](https://support.netx.net/hc/en-us/articles/4409719581207-Portal-User-Guide#PortalUserGuide-AssetsGalleryviewsandtheassetstab)
 
