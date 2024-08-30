@@ -1,13 +1,7 @@
-## Background:
 
-This `dams-netx` repo contains information about scripts to help integrate EMu and NetX, and project timelines for further integration.
+Welcome!  This `dams-netx` repo contains information about scripts to help integrate EMu and NetX, and project timelines for further integration.  
+For details, see:
 
-**2022**: NetX was implemented as the Field Museum's dedicated digital asset management system (DAMS), integrated with EMu Multimedia. 
-- A one-way connection pulls new/updated EMu Multimedia to NetX daily.
-
-**2023**: Data from related Catalogue, Events, and Exhibit Objects is added to the daily one-way sync from EMu to NetX.
-
-**2024**: Further integration is planned, including:
-  - implement return-trip to sync edits from NetX to EMu Multimedia for specific user-groups/assets
-  - sync EMu Groups with NetX Collections where appropriate
-  - sync EMu Events-via-Groups
+### 1. [Public Portal How-to for users](https://github.com/fieldmuseum/dams-netx/wiki/Portal:-How-to)
+### 2. [Public Portal FAQ for FMNH staff](https://github.com/fieldmuseum/dams-netx/wiki/PROJECT:-Public-Portal)
+### 3. [Timeline of FMNH NetX development](https://github.com/fieldmuseum/dams-netx/wiki/FMNH-NetX-and-dams%E2%80%90netx)
