@@ -1,5 +1,6 @@
 
-Welcome!  This `dams-netx` repo contains information about scripts to help integrate EMu and NetX, and project timelines for further integration.  
+Welcome!  This `dams-netx` repo contains information about development related to the FMNH Public Portal for media, internal DAMS, and EMu-NetX integration.
+
 For details, see:
 
 ### 1. [Public Portal How-to for users](https://github.com/fieldmuseum/dams-netx/wiki/Portal:-How-to)
