@@ -29,4 +29,16 @@ The public portal can be accessed by anyone online -- no login is required.
 
 If you recommend adding a link to the portal from a page on fieldmuseum.org, please let us know which page/s would help by [creating an issue](https://github.com/fieldmuseum/dams-netx/issues/new) and adding the `portal` label to it.
 
+## How do I request an addition to the [Featured Media](https://dams.fieldmuseum.tech/portals/museum-media/#page/featured-media) page?
+
+1. Coordinate with your area's [power user](https://github.com/fieldmuseum/EMu-Documentation/discussions/467) to setup one of the following:
+    - **NetX Collections** -- a shared set of media assets, grouped in NetX or EMu. ([How-to is here](https://docs.google.com/document/d/1K5QC_7d8A6FzL6qWDsCphrhHKkiMbyuiKJPAToowTJY/edit#heading=h.ckmwocaxizea))
+      - e.g.: https://dams-test.fieldmuseum.tech/app/#cart-assets/4003
+    - **Potted-search Link** -- a link to results for a pre-set keyword search
+      - e.g. https://dams-test.fieldmuseum.tech/portals/museum-media/#search/basic/wombat
+
+2. Contact Helpdesk and share these three pieces of info:
+    - **URL** for the collection or link
+    - **Short title** text for the collection or link
+    - **GUID** for thumbnail image
 
