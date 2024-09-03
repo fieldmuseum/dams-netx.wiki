@@ -4,11 +4,15 @@ The public portal is the public-facing website for the Field Museum digital asse
 
 ## What's in the public portal?
 
-- The public portal includes media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
+The public portal includes media assets from across the Field Museum, including Collections (Anthropology, Botany, Geology, Zoology, Photo Archives), Action, Research, Exhibitions, IA, Learning, Marketing, and Technology.
 
-- Assets are accessible in the external portal only if they match the following criteria in NetX:
+- Assets are accessible in the public portal only if they match the following criteria in NetX:
   - Publish on Internet = "Yes" 
   - Record Status = "Active"
+
+- These filters and fields are displayed in the public portal:
+  - [Portal Search Filters](https://github.com/fieldmuseum/dams-netx/discussions/43)
+  - [Portal Record Detail Page Attributes (Fields)](https://github.com/fieldmuseum/dams-netx/discussions/42)
 
 ## Who manages the media assets?
 
@@ -42,3 +46,6 @@ If you recommend adding a link to the portal from a page on fieldmuseum.org, ple
     - **Short title** text for the collection or link
     - **GUID** for thumbnail image
 
+## Where can I submit public portal suggestions / questions / problems?
+- [Discussions](https://github.com/fieldmuseum/dams-netx/discussions?discussions_q=label%3Aportal+) for suggestions/questions
+- [Issues](https://github.com/fieldmuseum/dams-netx/issues?q=is%3Aissue+label%3Aportal+is%3Aopen) for problems
