@@ -1,6 +1,6 @@
 ## What is the public portal?
 
-The public portal is the public-facing website for the Field Museum digital asset management system (DAMS).  As of Fall 2024, it is publicly accessible at https://dams.fieldmuseum.tech/portals/museum-media 
+The public portal is the public-facing website for the Field Museum digital asset management system (DAMS).  As of Fall 2024, it is publicly accessible at **https://dams.fieldmuseum.tech/portals/museum-media**
 
 ## What's in the public portal?
 
@@ -22,7 +22,7 @@ The public portal includes media assets from across the Field Museum, including 
 
 ## Who manages the public portal?
 
-With input from the FMNH DAMS user group, the FM Technology Department maintains the public portal front-end and coordinates with NetX when additional functionality is needed.
+With input from the FMNH DAMS user group, the FM Technology Department maintains the public portal front-end and coordinates with NetX when additional functionality is needed. For more information about its setup and launch during 2024, see the [project timeline here](https://github.com/orgs/fieldmuseum/projects/21/views/4?pane=info&statusUpdateId=46105).
 
 ## Who can access the public portal?
 
