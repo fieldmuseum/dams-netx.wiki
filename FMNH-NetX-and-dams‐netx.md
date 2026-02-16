@@ -21,4 +21,4 @@ The in-house NetX / EMu Multimedia working group meets bi-weekly. ([Meting info 
 #### **2026**:
 Further integration and access, including:
   - [ ] - implement return-trip to sync edits from NetX to EMu Multimedia for specific user-groups/assets - [project here](https://github.com/orgs/fieldmuseum/projects/19)
-  - sync EMu Events-via-Groups
+  - [ ] - sync EMu Events-via-Groups
