@@ -12,12 +12,13 @@ The in-house NetX / EMu Multimedia working group meets bi-weekly. ([Meting info 
 - Data from related Catalogue, Events, and Exhibit Objects is added to the daily one-way sync from EMu to NetX.
 
 #### **2024**: 
-- sync EMu Groups with NetX Collections where appropriate
-- launch Public Portal - [portal site here](https://dams.fieldmuseum.tech/portals/museum-media/) and [project here](https://github.com/orgs/fieldmuseum/projects/21/views/4)
+- EMu Groups sync'ed with NetX Collections where appropriate
+- Public Portal launched - [portal site here](https://dams.fieldmuseum.tech/portals/museum-media/) and [project here](https://github.com/orgs/fieldmuseum/projects/21/views/4)
 
 #### **2025**:
-Further integration and access, including:
-  - [ ] - launch Brand Center portal - [portal site here](https://dams.fieldmuseum.tech/portals/brandcenter/) and [project here](https://github.com/orgs/fieldmuseum/projects/24/views/3)
-  - [ ] - implement return-trip to sync edits from NetX to EMu Multimedia for specific user-groups/assets - [project here](https://github.com/orgs/fieldmuseum/projects/19)
-  - [ ] - sync EMu Events-via-Groups
+- Brand Center portal launched - [portal site here](https://dams.fieldmuseum.tech/portals/brandcenter/) and [project here](https://github.com/orgs/fieldmuseum/projects/24/views/3)
 
+#### **2026**:
+Further integration and access, including:
+  - [ ] - implement return-trip to sync edits from NetX to EMu Multimedia for specific user-groups/assets - [project here](https://github.com/orgs/fieldmuseum/projects/19)
+  - sync EMu Events-via-Groups
