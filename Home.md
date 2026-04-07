@@ -17,3 +17,11 @@ Site URL: https://dams.fieldmuseum.tech
 
 ## 3. NetX / EMu integration
 - [Timeline of FMNH NetX development](https://github.com/fieldmuseum/dams-netx/wiki/FMNH-NetX-and-dams%E2%80%90netx)
+
+---
+## NetX Server Specifications
+- Number of nodes: 4 (+ 1 database server)
+- OS: Linus (AlmaLinux release 9.7)
+- CPU: Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz (6-core)
+  - version: 6.85.7
+- RAM: 24GB for each node (32GB for database server)
