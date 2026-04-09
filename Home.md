@@ -20,8 +20,22 @@ Site URL: https://dams.fieldmuseum.tech
 
 ---
 ## NetX Server Specifications
-- Number of nodes: 4 (+ 1 database server)
-- OS: Linus (AlmaLinux release 9.7)
-- CPU: Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz (6-core)
-  - version: 6.85.7
-- RAM: 24GB for each node (32GB for database server)
+
+Web Servers (qty 4)
+- 6 vCPU
+- 24GB RAM
+- Shared storage to Synology File Server. NFS mounted
+
+Database Server (qty 1)
+- 8 vCPU
+- 32GB RAM
+- 256GB Disk for database
+
+Solr Server (qty 1)
+- 6 vCPU
+- 24GB RAM
+- 128GB Disk
+
+Load Balancer (qty 1)
+- 2 vCPU
+- 8GB RAM
